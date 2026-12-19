@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "musica-tra-le-sponde",
+    "content": "event-content/musica-tra-le-sponde.md",
+    "title": "Musica tra le sponde",
+    "publication_date": "2026-12-19",
+    "featured_image": "assets/media/nabil-bey-by-giulio-paravani-1.jpg",
+    "categories": ["Musica", "Mediterraneo", "Incontri"]
+  },
+  {
+    "slug": "intra-mare-baina-al-bihar",
+    "content": "event-content/intra-mare-baina-al-bihar.md",
+    "title": "Intra Mare — Baina al Bihar",
+    "publication_date": "2026-11-28",
+    "featured_image": "assets/media/intra-mare-1.jpg",
+    "categories": ["Teatro", "Musica", "Mediterraneo"]
+  },
+  {
+    "slug": "specchi-gaza-e-noi",
+    "content": "event-content/specchi-gaza-e-noi.md",
+    "title": "Specchi: Gaza e noi",
+    "publication_date": "2026-10-17",
+    "featured_image": "assets/media/specchi-gaza-e-noi-1.jpg",
+    "categories": ["Incontri", "Memoria", "Cultura"]
+  },
+  {
+    "slug": "il-mare-ricorda",
+    "content": "event-content/il-mare-ricorda.md",
+    "title": "Il mare ricorda",
+    "publication_date": "2026-09-05",
+    "featured_image": "assets/media/il-mare-ricorda-1.jpg",
+    "categories": ["Musica", "Memoria", "Mediterraneo"]
+  }
+]
